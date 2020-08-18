@@ -1,4 +1,5 @@
-# BastWAN
+# BastWAN Tutorial: Setting up and using BastWAN/RAK4260
+
 
 ![](https://github.com/ElectronicCats/Bast-WAN/wiki/assets/BastWAN.jpg)
 
